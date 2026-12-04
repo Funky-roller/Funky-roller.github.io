@@ -1,5 +1,5 @@
 # Davis
 
-个人博客：摄影 / 舞蹈 / 语言研究。
+摄影师 / Dancer / 研究者。
 
-本仓库保存已构建的静态网站。GitHub Pages 发布源设置为 main 分支、根目录。
+构建后的静态博客。Settings → Pages → Deploy from a branch → main → /(root)。
