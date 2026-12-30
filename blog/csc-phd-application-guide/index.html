@@ -1,0 +1,447 @@
+<!DOCTYPE html><html lang="zh-CN" data-motion="on"> <head><meta charset="UTF-8"><script>
+      // Keep public URLs and return history free of the internal release key.
+      const pageUrl = new URL(location.href);
+      if (pageUrl.searchParams.has('_fr')) {
+        pageUrl.searchParams.delete('_fr');
+        history.replaceState(history.state, '', pageUrl);
+      }
+    </script><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="国内硕士如何申请 CSC 公派读博？从联系导师到获批派出"><meta name="theme-color" content="#1A1D29"><title>国内硕士如何申请 CSC 公派读博？从联系导师到获批派出 · Davis</title><link rel="icon" type="image/svg+xml" href="/brand/fr.svg"><style>:root{--paper:#FCFCFD;--ink:#1A1D29;--seal:#243EC4;--celadon:#657892;--muted:#656979;--line:#DFE3EC;--font-heading:"Noto Serif SC", "Source Han Serif SC", "Songti SC", "SimSun", "Noto Serif JP", "Yu Mincho", serif;--font-body:Inter, "Helvetica Neue", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", "Noto Sans JP", "Yu Gothic", sans-serif;--font-japanese:"Noto Serif JP", "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif SC", serif;--font-mono:"SFMono-Regular", Consolas, "Liberation Mono", monospace;--motion-micro:180ms;--motion-component:280ms;--motion-reveal:650ms;--motion-spin:36s;--motion-ease:cubic-bezier(.22, 1, .36, 1)}</style><script>
+        try {
+          const key = 'davis-cinema-arrival';
+          const pending = sessionStorage.getItem(key);
+          sessionStorage.removeItem(key);
+          const arrival = JSON.parse(pending ?? 'null');
+          if (arrival?.path === location.pathname + location.hash &&
+              Date.now() - arrival.started < 30000 &&
+              document.documentElement.dataset.motion !== 'off' &&
+              !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            document.documentElement.dataset.cinemaArrival = 'true';
+            if (typeof arrival.label === 'string' && arrival.label.trim()) {
+              document.documentElement.dataset.cinemaLabel = arrival.label;
+            }
+          }
+        } catch { /* The destination can open directly. */ }
+      </script><link rel="stylesheet" href="/_astro/katex.DFmzn4h4.css"><style>:root{--muted-readable:color-mix(in srgb, var(--muted) 86%, var(--ink));--text-xs:.8125rem;--text-sm:.875rem;--text-base:1rem;--text-lg:1.25rem;--text-title:clamp(2rem,4vw,3.5rem);--text-display:clamp(3.5rem,8vw,7.5rem);--leading-body:1.8;--leading-title:1.2;--tracking-label:.14em;--tracking-title:.06em;--space-1:.5rem;--space-2:1rem;--space-3:1.5rem;--space-4:2rem;--space-5:3rem;--space-6:5rem;--space-7:8rem;--content-width:1248px;--page-gutter:clamp(1.25rem,5vw,5rem);--grid-gap:clamp(1.5rem,4vw,4rem);--border:1px solid var(--line);--radius:2px;--shadow:none}
+</style><link rel="stylesheet" href="/_astro/StudioLayout.BA0tBVOU.css"><link rel="stylesheet" href="/_astro/cinema-opening.C13s-em5.css"></head> <body class="studio-page journal-reader"> <a class="skip-link" href="#main">跳到内容</a> <div class="cinema-curtain" data-cinema-curtain hidden aria-hidden="true"> <span data-cinema-greeting lang="ru"></span> </div>  <header class="studio-header" data-studio-header> <a class="studio-brand" href="/home/" data-chapter="首页"><img class="studio-brand-mark" src="/brand/fr.svg" width="36" height="36" alt=""><span class="brand-credit" lang="en"><strong>FUNKY-ROLLER</strong><span>Code by Davis Zhang</span></span></a> <nav aria-label="主导航"> <a href="/projects/" data-chapter="工作">工作</a><a href="/blog/" data-chapter="随记" aria-current="page">随记</a><a href="/photography/" data-chapter="摄影">摄影</a><a href="/about/" data-chapter="关于">关于</a> </nav> <button class="studio-menu-button" aria-label="打开菜单" type="button" data-studio-menu data-magnetic aria-controls="studio-menu" aria-expanded="false"><span aria-hidden="true"></span></button> </header> <dialog id="studio-menu" class="studio-menu" aria-label="站点菜单"> <button type="button" data-menu-close aria-label="关闭菜单"><span aria-hidden="true"></span></button> <div class="drawer-panel"> <div class="studio-menu-top"><span lang="en">Navigation</span><a data-menu-return hidden href="/home/">← 返回</a></div> <nav aria-label="站点菜单"> <a style="--order:0" href="/home/" data-chapter="首页"><span>首页</span><small lang="en">Home</small></a><a style="--order:1" href="/projects/" data-chapter="工作"><span>工作</span><small lang="en">Work</small></a><a style="--order:2" href="/blog/" data-chapter="随记" aria-current="page"><span>随记</span><small lang="en">Journal</small></a><a style="--order:3" href="/photography/" data-chapter="摄影"><span>摄影</span><small lang="en">Photography</small></a><a style="--order:4" href="/about/" data-chapter="关于"><span>关于</span><small lang="en">About</small></a> </nav> <div class="studio-menu-meta"><span>日本 · 新潟市</span><time data-studio-time data-zone="Asia/Tokyo"></time></div> </div> </dialog>  <main class="wrap reading-shell" id="main"> <article class="reading-page"> <nav class="reading-navigation" aria-label="文章导航"> <a class="text-link" data-return href="/blog/">← 返回随记档案</a> </nav> <div class="reading-progress" aria-hidden="true"></div> <header class="reading-header"> <p class="reading-meta"><time datetime="2026-12-15T00:00:00.000Z">2026年12月15日</time></p> <h1>国内硕士如何申请 CSC 公派读博？从联系导师到获批派出</h1> <a href="#story" class="studio-round story-start" aria-label="开始阅读" data-magnetic><span aria-hidden="true">↓</span></a> </header> <div id="story" class="reading-grid with-outline"> <aside class="reading-outline"> <details open> <summary>目录</summary> <nav aria-label="本文目录"> <ol><li><a href="#一先弄清自己报哪一个项目">一、先弄清自己报哪一个项目</a></li><li><a href="#二申请资格和推荐单位">二、申请资格和推荐单位</a></li><li><a href="#三联系导师的同时把学费问清楚">三、联系导师的同时，把学费问清楚</a></li><li><a href="#四收到录取通知后逐项查这封信">四、收到录取通知后，逐项查这封信</a></li><li><a href="#五外语证明怎么选">五、外语证明怎么选</a></li><li><a href="#六材料由谁准备谁签字">六、材料由谁准备，谁签字</a></li><li><a href="#七外文学习计划和中文研修计划怎么写">七、外文学习计划和中文研修计划怎么写</a></li><li><a href="#八从校内推荐到系统提交">八、从校内推荐到系统提交</a></li><li><a href="#九获批之后还要办什么">九、获批之后还要办什么</a></li><li><a href="#提交前的最后一次核对">提交前的最后一次核对</a></li><li><a href="#政策原文与办理入口">政策原文与办理入口</a></li></ol> </nav> </details> </aside> <div class="reading-main">   <div class="reading-content"> <p>2026 年，国家建设高水平大学公派研究生项目在 3 月 10 日开放网申。同一年，<a href="https://ge.lzu.edu.cn/tongzhigonggao/2026/0113/327374.html">兰州大学要求学生在 3 月 5 日向学院交材料</a>，<a href="https://gs.fudan.edu.cn/b6/c7/c2788a767687/page.htm">复旦大学要求院系在 3 月 6 日前完成校内系统操作并报送材料</a>。等国家系统开放再向学院打听，可能已经错过了本校推荐。</p>
+<p>准备申请时，先记下外方奖学金截止日、博士入学申请截止日、国内院系收件日和国家网申截止日。<strong>其中最早的那个日期，决定了第一批材料什么时候必须备齐。</strong> 再看每个节点要交什么，尤其是哪些文件需要别人签字。</p>
+<p>国内硕士通过高水平项目出国读博，通常要同时办两件事。一边向国外大学申请博士入学和学费减免，一边向国内学校确认推荐资格和校内选拔安排。等外方文件到手，按校内要求完成推荐和国家网申。受理单位审核后，国家留学基金委组织专家评审。获批后还要签约、办签证和派出手续。</p>
+<blockquote>
+<p>更新于 2026 年 12 月 30 日。下文的年龄、语言标准、材料和时间表依据 <strong>2026 年国家建设高水平大学公派研究生项目</strong>。截至整理时，尚未核实到 2027 年该项目的完整指南。<a href="https://hitgs.hit.edu.cn/2026/1120/c17382a408072/page.htm">高校的提前准备通知</a>也注明部分内容参考上一年度政策。文中单独注明的 2027 年合作项目已有专门通知。跨年度使用时，请从<a href="https://www.csc.edu.cn/chuguo">国家留学网出国留学专栏</a>进入相应年份。</p>
+</blockquote>
+<h2 id="一先弄清自己报哪一个项目">一、先弄清自己报哪一个项目</h2>
+<p>CSC 是国家留学基金管理委员会（China Scholarship Council）的英文缩写。平时说的“申请 CSC”，可能对应好几个项目。以博士阶段为例，先看学位由谁授予，再查资助从哪个项目申请。</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>计划</th><th>2026 年高水平项目中的留学身份</th><th>期限</th></tr></thead><tbody><tr><td>进入国外大学读博，取得外方博士学位</td><td>攻读博士学位研究生，常称“攻博”</td><td>一般 36 至 48 个月</td></tr><tr><td>已在国内读博，赴国外完成部分研究，回国答辩</td><td>联合培养博士研究生，常称“联培”</td><td>6 至 24 个月</td></tr></tbody></table>
+<p>读完国内硕士后到国外读博，即使硕士导师和外方教授一直有合作，通常也选“攻读博士学位研究生”。“联合培养”描述的是培养安排，导师之间有没有合作是另一个问题。想去国外读硕士，则要另查招收攻读硕士学位人员的项目。</p>
+<h3 id="高水平项目和国外合作项目怎么选">高水平项目和国外合作项目怎么选</h3>
+<p>打开<a href="https://bg.csc.edu.cn/">国家留学网项目检索</a>，按目的国、留学身份和外方学校查当年的项目。接着打开外方研究生院和奖学金办公室的网页，核对适用校区、院系、入学批次、提名方式及费用。两边的名称有时并不完全相同。</p>
+<ul>
+<li><strong>国家建设高水平大学公派研究生项目</strong>，下称“高水平项目”。2026 年按“所在单位或个人合作渠道”申报。申请人可以自己联系导师，也可以借助本校合作关系。网申前须取得符合要求的外方接收文件，攻博还要落实学费。</li>
+<li><strong>国外合作项目</strong>。国家留学基金委与外方有专门协议，具体选谁、先向哪一方申请、是否需要提名，查这一项合作奖学金的指南。2026 年原高水平项目下的“中外合作渠道”已调整到这里。</li>
+<li><strong>本校获批的项目制项目</strong>。如创新型人才国际合作培养项目，国内单位先立项，再从符合条件的人员中选拔。向学院查项目名称、合作单位、可选专业和当年名额。</li>
+</ul>
+<p>外方官网写了 “CSC Joint Scholarship”，还要问奖学金办公室一句，<strong>学校是否已将我列入今年报送给 CSC 的合作项目提名名单？</strong> 根据<a href="https://gs.dhu.edu.cn/2026/0121/c24857a371212/page.htm">高水平项目答疑第 1 问</a>，已经列入名单的人员不建议再走高水平项目。若未获提名，也要确认外方是否仍愿意全额承担学费，才能判断另一条路是否可行。</p>
+<h3 id="哪一方先申请得看具体批次">哪一方先申请，得看具体批次</h3>
+<p><a href="https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/monash-university-china-scholarship-council-joint-scholarship-csc">蒙纳士大学的联合奖学金页面</a>建议从 10 月着手，最迟 1 月 31 日向该校申请，并在申请中注明奖学金名称。学校通常在 3 月 1 日前向成功者发出录取通知，之后再向 CSC 申请。页面还列明了学院承担全额学费和提供生活补贴的安排。申请具体年度时，还要查所在学院有没有更早的预审。</p>
+<p>同样是赴澳读博，西悉尼大学等学校参与的<a href="https://iceo.xisu.edu.cn/info/1061/6177.htm">澳、新、加 19 校 2027 年合作项目</a>先由中方选拔奖学金候选人，再由外方决定录取。申请人仍需同步联系外方、准备校方材料。按<a href="https://oice.hbu.cn/tzgg/1961.jhtml">后续延期通知</a>，这一批的国家网申已于 <strong>2026 年 9 月 30 日 14 时</strong>截止。等到 2027 年春天再查，已经晚了半年。</p>
+<p>还有一种情况是网页仍在，目标入学批次却已停招。<a href="https://www.osaka-u.ac.jp/ja/international/inbound/Studyabroad_scholarship/csc/zh">大阪大学的 CSC-OU 页面</a>保留着往届申请办法，同时在页首写明该联合奖学金停招 2027 年 10 月和 2028 年 4 月入学的学生。其他渠道能否减免学费，须另向研究科确认。</p>
+<h2 id="二申请资格和推荐单位">二、申请资格和推荐单位</h2>
+<p>以下回到高水平项目。资格要对照两份文件看。<a href="https://www.csc.edu.cn/article/4048">年度选派指南</a>规定国家公派留学的基本条件，<a href="https://www.csc.edu.cn/article/4034">高水平项目指南</a>第十至十四条进一步规定年龄、身份和外语要求。</p>
+<h3 id="哪些人可以申请">哪些人可以申请</h3>
+<p>申请人须具有中华人民共和国国籍，无国外永久居留权，申请时已满 18 周岁，身心健康，符合政治素质、品行、学术诚信、专业能力及学成回国服务等要求。2026 年高水平项目的年龄上限为 35 岁，指南列明的出生日期界限为“1990 年 1 月 1 日以后出生”。下一年度直接看新指南给出的日期。</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>申请时的身份</th><th>需要核对的条件</th></tr></thead><tbody><tr><td>国内在读硕士、应届硕士毕业生</td><td>具备一定科研能力和科研成果，已取得外方博士接收文件和学费证明。硕士尚未毕业可以申报</td></tr><tr><td>国内应届本科毕业生</td><td>达到本校免试直升研究生水平，无须实际进入推免名单。申报国外硕博连读时，外方须明确最终攻博且无条件转博</td></tr><tr><td>国内行政机关、科研机构、企事业单位工作人员</td><td>有学士及以上学位，工作实绩突出，有较强科研能力，由单位推荐，另备外方文件</td></tr><tr><td>国内全日制在读博士</td><td>可申请联培，须有正式邀请信及双方导师共同制定的计划。硕博连读、直博生须已正式转入博士阶段</td></tr><tr><td>在国外攻读学位的人员</td><td>仅限当年实施国别和规定的学籍、毕业状态，另有一套材料要求</td></tr></tbody></table>
+<p>在读硕士、应届硕士以及硕博连读、直博生，不能按 2026 年高水平项目申请赴国外硕博连读。已获得博士学位者不在本项目攻博选拔范围内。项目指南没有给出全国统一的论文篇数、期刊级别或 GPA 分数线。校内选拔和外方招生仍可能另设条件。</p>
+<h3 id="哪些情况会影响受理">哪些情况会影响受理</h3>
+<p>根据年度选派指南第七条，以下情况原则上暂不受理。涉及既往资助的，还要查原项目有无特殊规定。</p>
+<ul>
+<li>已取得国外全额奖学金。</li>
+<li>已有仍在有效期内的国家公派出国留学资助资格，或已经申报国家公派项目、结果尚未公布。</li>
+<li>曾未经国家留学基金委批准擅自放弃资助资格，从那次资格有效期届满之日起还未满两年。</li>
+<li>曾受国家留学基金资助出国，回国后服务尚未满两年。符合条件的本科生、硕士研究生可按规定申请服务期顺延。</li>
+</ul>
+<p>可以在选校阶段同时联系多所大学。正式申报高水平项目时只能选一所外方院校。拿到多份录取后，应先比较导师、学费和入学期限，再决定提交哪一份。</p>
+<h3 id="在国外交换找国内学校还是驻外使领馆">在国外交换，找国内学校还是驻外使领馆</h3>
+<p><strong>推选单位</strong>审核申请并出具推荐意见，<strong>受理单位</strong>核查材料、通过系统向国家留学基金委报送。部分高校兼具两种身份，其他学校需经指定受理单位报送。系统里的“受理单位”要按本校当年通知和受理单位名录填写。</p>
+<p>保留国内硕士学籍、在境外做非学位交换，硕士学位仍由国内学校授予，建议先向国内研究生院或国际交流处确认能否按在读硕士参加校内推荐。说明交换起止日、经费来源、预计毕业日，以及申报时能否回校。还要问清境外能否参加评审、谁能代交纸件、翻译件由哪个部门盖章。若交换本身由 CSC 资助，须一并说明原项目和履约情况。</p>
+<p>驻外渠道另有明确范围。以<a href="https://jp.china-embassy.gov.cn/zytz_0/202601/t20260120_11815710.htm">中国驻日本大使馆 2026 年通知</a>为例，列入范围的有在外应届硕士毕业生、在国外取得硕士学位且离校不超过一年者（毕业离校后已回国者除外），以及在外自费攻读博士一年级的学生。仅凭一段非学位交换经历，不能认定自己属于其中一类。在外自费博一学生原则上须继续在本校攻读，申请时须有注册证明、导师同意函及学费证明。获批后从博二起算资助。</p>
+<p>国内已经毕业离校的读者尤其要注意。<a href="https://www.csc.edu.cn/article/4037">官方答疑第 13 问</a>要求通过国内工作单位推荐。尚未就业、学籍即将结束，或本校另有应届生认定期限时，宜在离校前向学校和受理单位确认推荐资格，保留书面答复。</p>
+<h2 id="三联系导师的同时把学费问清楚">三、联系导师的同时，把学费问清楚</h2>
+<p>高水平项目资助一次往返国际旅费，以及资助期内的奖学金。奖学金可用于基本生活、注册、医疗保险、书籍资料等开支。这些费用要从奖学金里安排，不能按每一项都能另行报销来做预算。<strong>2026 年高水平项目本身不提供学费资助。</strong></p>
+<p>这就解释了为什么申请人拿到博士录取，仍可能过不了材料审核。外方同意招收一个学生，和外方愿意负担这个学生几年的学费，可能由两个部门决定。</p>
+<h3 id="先查院系再写第一封邮件">先查院系，再写第一封邮件</h3>
+<p>先读院系的博士招生页，弄清是否需要意向导师、是否要先交研究意向书（EOI），以及博士申请和奖学金申请能否同时提交。再读导师近期与选题最相关的论文，确认对方能指导的是研究问题、资料处理还是具体方法。</p>
+<p>需要事先联系导师时，首封邮件写清目前学位、预计毕业时间、拟入学学期、想解决的问题、已经做过的工作，以及为什么联系这位老师。附上学术简历和简短研究构想。说明计划申请 CSC，问对方是否有指导名额、院系是否接收这类资助的博士生。</p>
+<p>导师愿意指导后，尽快找能决定经费和录取的部门。下面三句可以直接用于后续通信，按实际缺项选用。</p>
+<ul>
+<li><strong>确认学费。</strong> If I receive CSC funding, will the university cover the full tuition fees for the entire PhD programme? Could you confirm the duration of the fee waiver in writing?</li>
+<li><strong>确认提名。</strong> Will the university nominate me to the CSC under a formal partnership agreement? If so, what is the official name of the scheme?</li>
+<li><strong>确认出件时间。</strong> My home university requires the admission and tuition funding documents by [date]. Would it be possible to issue both documents by then?</li>
+</ul>
+<p>这里的日期应填希望外方交付文件的日期，从国内学院收件日往前预留翻译、盖章的时间。若外方的答复只说“可以申请学费奖学金”，继续问评选何时结束、谁发结果、未获提名时原来的减免承诺是否仍有效。</p>
+<h3 id="学费生活费和资助年限要分开算">学费、生活费和资助年限要分开算</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>外方文件写明的情况</th><th>如何判断</th></tr></thead><tbody><tr><td>全免学费，或由外方全额资助学费</td><td>符合攻博的基本学费要求。再核对覆盖年限、生效条件和续期办法</td></tr><tr><td>只减免部分学费，差额由学生承担</td><td>高水平攻博不允许个人或第三方补交学费差额，须向外方落实其余部分的全额减免或资助</td></tr><tr><td>全免学费，另有少量生活补助</td><td>扣除学费资助后，外方奖学金低于国家公派奖学金标准的，可按规定申请。应如实申报，并核对双方能否兼领</td></tr><tr><td>已获得国外全额奖学金</td><td>属于暂不受理情形。要区分全额学费资助和包含足额生活费的全额奖学金</td></tr><tr><td>联培邀请信没有提到学费</td><td>按 2026 年答疑视为不收学费。若明确收取学费，则不符合要求</td></tr></tbody></table>
+<p>少数国家按学年出具减免证明。<a href="https://gs.dhu.edu.cn/2026/0121/c24857a371212/page.htm">官方答疑第 27、28 问</a>专门提到美国部分高校的首年免学费表述。遇到这类文件，先查<a href="https://www.csc.edu.cn/article/3900">有关国别申请、派出注意事项</a>，再请受理单位核实。即使申报材料被认可，也要向学校问清第二年起如何续免。</p>
+<p>再把博士学制、学费覆盖期和 CSC 资助期写在同一行。高水平攻博超过 48 个月的，CSC 最多资助 48 个月，超期费用由个人承担。若外方写的是“3 至 4 年”，可请院系出具明确起止年月的补充说明，或由导师在签字版学习计划里确认。申请人自己少填了资助月份，审核时可能就按较短的期限核定。</p>
+<h2 id="四收到录取通知后逐项查这封信">四、收到录取通知后，逐项查这封信</h2>
+<p>高水平攻博在网申前须取得正式博士入学通知书，或符合要求的国外导师正式邀请信。普通邮件里一句愿意指导、院系允许递交博士申请、学校确认收到材料，都不足以证明已经获得博士接收资格。</p>
+<p>按<a href="https://www.csc.edu.cn/article/4035">国内申请人材料说明第 5 项</a>，外方因行政审批时限无法及时签发正式入学通知时，应出具意向明确的入学通知，使用学校专用信纸，由主管部门负责人或导师签字。遇到审批尚未结束的情况，尽早把拟用文件交受理单位核对。</p>
+<h3 id="有条件录取能不能用">有条件录取能不能用</h3>
+<p>2026 年高水平攻博原则上要求无条件录取。材料说明列出了三种可接受的附加条件。</p>
+<ol>
+<li>取得国家留学基金资助后，录取生效。</li>
+<li>提供本科或硕士毕业证书后，录取生效。</li>
+<li>对符合硕博连读申请资格的人员，通知明确完成规定硕士课程后可继续攻读博士，结合答疑还须核对无条件转博要求。</li>
+</ol>
+<p>判断时要读完录取信里的全部条件。即便其中一条只是“毕业后补交证书”，如果另一条要求补考语言、通过额外学术审核，就还有尚未解决的条件。达标后应请外方更新录取信。个别合作项目另有专用接收文件的，依该项目规定办理。</p>
+<h3 id="拿到-pdf-后对照这八项">拿到 PDF 后对照这八项</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>核对项</th><th>文件中应能找到的内容</th></tr></thead><tbody><tr><td>个人信息</td><td>姓名、出生日期、国内院校等。拼音逐字对照护照和网申表</td></tr><tr><td>留学身份</td><td>明确攻读博士学位或联合培养博士。攻博文件只写访问、交流或非学位研究身份，须向外方核实</td></tr><tr><td>起止时间</td><td>入学年月、结束年月及总期限。2026 批次要求入学不早于 2026 年 6 月、不晚于 2027 年 12 月 31 日</td></tr><tr><td>指导教师</td><td>实际指导教师姓名，能与简历和学习计划对应</td></tr><tr><td>学习内容</td><td>所读专业或主要研究工作</td></tr><tr><td>学费</td><td>攻博须明确免学费或获得全额学费资助，相关证明一并备齐</td></tr><tr><td>工作或学习语言</td><td>明确英语、日语或其他实际使用的语种</td></tr><tr><td>出具人</td><td>外方院校专用信纸、相应负责人或导师签字及联系方式</td></tr></tbody></table>
+<p>外方有时把录取、经费和语言写在不同文件里。先标出每项信息在哪一页。主信缺项的，请外方补发或出具正式补充说明，交受理单位确认如何合并上传。不要自行改动对方签发的 PDF。</p>
+<h2 id="五外语证明怎么选">五、外语证明怎么选</h2>
+<p>先看邀请信写的工作或学习语言，再查 CSC、留学目的国和外方院系各自的要求。赴日读英语授课博士，应核对英语条件。研究对象即使是日语，也不能据此用日语能力证明替代英语证明。</p>
+<p>按<a href="https://ice.ecust.edu.cn/upload/file/20260105/20260105130759_3714.pdf">2026 年高水平项目指南第十四条</a>，符合以下途径之一，同时满足留学国家和外方单位要求，才算达标。</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>途径</th><th>具体条件或应备证明</th></tr></thead><tbody><tr><td>外语专业学历</td><td>外语专业本科及以上毕业，专业语种应与留学目的国使用语种一致，并核对实际工作或学习语言</td></tr><tr><td>同语种留学、工作经历</td><td>近十年内在同一语种国家留学一学年（8 至 12 个月），或连续工作至少一年</td></tr><tr><td>全国外语水平考试</td><td>取得相应语种 WSK 合格证书</td></tr><tr><td>标准化语言考试</td><td>学术类雅思 6.5，托福 iBT 95，德、法、意、西语 B2，日语 N2，韩语 TOPIK 4 级</td></tr><tr><td>指定培训</td><td>在教育部指定出国留学培训部取得相应结业证书，英语为高级班，其他语种为中级班</td></tr><tr><td>外方考核或认可的其他考试</td><td>外方组织面试或考试并确认达到入学语言要求，须在录取或邀请文件中写明，或单独开证明。使用其他认可考试时须附成绩单和外方认可证明</td></tr></tbody></table>
+<p>三处细节值得在报名考试或请外方开证明前确认。</p>
+<p>2026 年答疑明确，雅思、托福、WSK 和 TOPIK 成绩<strong>有效期为两年</strong>，申请时须有效。还要看外方是否按入学日计算、是否规定单项最低分。遇到成绩单采用新分制，按当年文件和受理单位的认定办理。</p>
+<p>用<strong>交换经历</strong>证明语言能力，可以准备国家移民管理局出入境记录和接收单位出具的交流学习证明，起止时间应能核对。计划书上写着交换一年，不能证明申请时已经完成一学年的学习。</p>
+<p>如果使用<strong>外方面试证明</strong>，请对方写明考核方式、使用的语言，以及申请人已达到该项目的入学语言要求。邀请信只写“工作语言为英语”，仅说明用什么语言开展研究，尚未说明申请人通过了什么考核。</p>
+<h2 id="六材料由谁准备谁签字">六、材料由谁准备，谁签字</h2>
+<p>下表按<a href="https://gs.dhu.edu.cn/2026/0121/c24857a371213/page.htm">2026 年国内申请人材料清单</a>整理。建议先办涉及外方签字、原毕业学校盖章的材料。校内推荐表、纸质份数和提交方式另看本校通知。</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>材料</th><th>由谁办理</th><th>提交前看什么</th></tr></thead><tbody><tr><td>出国留学申请表（研究生类）</td><td>申请人在线填写</td><td>个人信息、留学情况、成果、中文研修计划。系统生成后下载留存</td></tr><tr><td>单位推荐意见表</td><td>院系、学校主管部门及受理单位</td><td>打印申请表时由系统生成，院系填写意见，主管部门审核，受理单位录入。按校内要求流转</td></tr><tr><td>正式入学通知或邀请信</td><td>申请人向外方索取并上传</td><td>对照上文八项，攻博同时落实学费证明</td></tr><tr><td>外文学习计划</td><td>申请人与导师商定，申请人上传</td><td>攻博由外方导师签字，联培由中外双方导师签字。两类均要求 1000 字以上</td></tr><tr><td>国外导师简历</td><td>原则上由外方导师本人提供并签字</td><td>原则上不超过一页。列教育和学术背景、在研项目、近五年论文及学术任职等</td></tr><tr><td>自本科起的成绩单</td><td>各阶段就读学校开具并盖章</td><td>包括本科及之后各阶段，直至最近结束的学期。硕士在读也要交完整本科成绩单</td></tr><tr><td>外语水平证明</td><td>申请人上传</td><td>语种、有效期、考试类型、外方认可信或经历证明齐全</td></tr><tr><td>居民身份证</td><td>申请人上传</td><td>有效期内，将正反面放在同一文档</td></tr><tr><td>最高学历、学位证书</td><td>申请人上传</td><td>按已经取得的最高学历、学位提交。硕士在读且最高学历为本科，通常交本科毕业证和学位证</td></tr><tr><td>校内专家评审意见表、国内导师推荐信</td><td>联培由受理单位上传</td><td>国内攻博无须向 CSC 提交这两项。国内学校预审或外方招生可能另要推荐信</td></tr><tr><td>受理单位另收的材料</td><td>按本校或主管部门要求</td><td>可能包括推荐公函、推荐表原件、在职及社保证明等，按要求另交</td></tr></tbody></table>
+<p>外方导师确因特殊原因<strong>无法在简历上签字</strong>，可由国内导师或相关专家审核签字。多位导师共同指导，提交实际或主要指导教师的签名简历。符合条件的硕博连读申请人如暂未确定外导，可在申请表相应栏目说明，暂不提交外导简历，外文计划由国内推选单位审核签字。</p>
+<p><strong>应届本科毕业生</strong>无须提交最高学历、学位证书。最高学位在境外取得的，可只交学位证。确实无法提供证书扫描件，按材料说明核对可用的学信网备案表或档案主管部门证明。成绩单无法取得时，可请档案馆、教务处等主管部门开具相应证明。</p>
+<p><strong>日语、法语等非英语外文材料须附中文翻译件</strong>。非英语入学通知、邀请信及外文学习计划的中文译件，还须由推选单位加盖审核部门公章。人在境外时，提前确认哪个部门审译、接受何种递交方式，以及盖章需要几个工作日。</p>
+<h2 id="七外文学习计划和中文研修计划怎么写">七、外文学习计划和中文研修计划怎么写</h2>
+<p>申请外方博士时交过一份 Research Proposal，到了 CSC 申报阶段，仍要分别处理外文附件和中文网申栏目。两份材料说的是同一项研究，读者和用途有所区别。</p>
+<h3 id="外文学习计划要让导师能确认">外文学习计划要让导师能确认</h3>
+<p>可以沿用外方审过的研究计划。再补查三件事，研究对象和材料是否明确，导师及所在单位能提供哪些具体指导，时间安排能否覆盖邀请信里写的整个留学期。最后把定稿送导师签字，给双方留一份签字后的完整版本。</p>
+<p><a href="https://gs.dhu.edu.cn/2026/0121/c24857a371213/page.htm">材料说明第 6 项</a>对篇幅的原文是“1000 字以上”。若本校对英文按单词计数有具体规定，照本校要求准备。中文研修计划另按网申平台当年的篇幅提示填写。</p>
+<h3 id="中文研修计划要交代为什么值得去能否做完">中文研修计划要交代为什么值得去、能否做完</h3>
+<p><a href="https://www.csc.edu.cn/article/4034">项目指南第二十二条</a>列出的评审因素包括个人基础、外方单位在该领域的水平、导师指导条件、专业需求、留学必要性、计划可行性和单位推荐意见。动笔时可以按下面的顺序组织，系统另有栏目要求时再调整。</p>
+<ol>
+<li><strong>研究问题。</strong> 现有研究对什么已有共识，哪一个判断仍缺少证据？把问题写到能说清需要什么材料才能回答的程度。</li>
+<li><strong>已有准备。</strong> 挑出与课题直接相关的论文、课程训练、预调查或技术工作，说明本人完成了哪一步。合著写清分工，在审稿件如实标注状态。</li>
+<li><strong>选择这所学校的理由。</strong> 找到研究中最难完成的一步，再说明外方哪位研究者、哪个团队或哪项训练能解决它。涉及非公开数据、设备或田野准入，要区分已获许可和仍待申请。</li>
+<li><strong>方法与风险。</strong> 交代材料来源、筛选标准、分析步骤和验证办法。若样本不足、审批推迟或关键数据拿不到，写明仍能回答哪个较小的问题。</li>
+<li><strong>进度。</strong> 按学期或阶段写清预期完成的工作以及判断完成的标准，把必要的审批、试验、修订和论文写作留在时间表里。</li>
+<li><strong>回国后的工作。</strong> 结合已有基础，说明能继续做哪些研究、开设什么课程、开展何种合作。资料受授权限制时，写清哪些方法、代码或教学材料可以共享。</li>
+</ol>
+<p>以语料库研究为例，假如主要语料在国内也能在线检索，仅写“赴国外获取丰富的语料资源”，很难解释出国的必要性。更值得写的是现有分析卡在哪里。若不同年代的文本体裁分布不同，词频升降可能来自选材差异。外方团队是否做过可比语料抽样？拟接受哪些具体训练？能否在第一学期完成抽样方案和一轮标注复核？把这些问题查实以后，选校理由、研究方法和第一阶段的成果就能相互印证。</p>
+<p>导师能否接收还涉及人数。2026 年高水平项目原则上对同一外方导师、同一留学身份，当年最多新资助 2 人。攻博与联培分别计算，往年已录取者不计入当年限额。国内外为同一导师的申请不获支持。这个限制只适用于相应项目，不能用来推算导师全部博士生招生名额。</p>
+<h2 id="八从校内推荐到系统提交">八、从校内推荐到系统提交</h2>
+<p>有的学校先做院内选拔，再开放国家系统填报，有的要求先交系统导出的申请表。拿到本校通知后，把院系和学校两级的工作分别记下来，尤其注意谁负责递交推荐意见表原件。</p>
+<h3 id="2026-年高水平项目时间表">2026 年高水平项目时间表</h3>
+<p>以下均为北京时间，属于已结束的申报批次。校内时间以本校通知为准。</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>时间</th><th>谁要完成什么</th></tr></thead><tbody><tr><td>2026 年 3 月 10 日 0 时</td><td>国家网申开放</td></tr><tr><td>2026 年 4 月 1 日 14 时</td><td>个人网申截止。项目渠道有误，须在此之前改正</td></tr><tr><td>2026 年 4 月 15 日前</td><td>受理单位完成审核、推荐和报送。这个节点不接受个人首次补报</td></tr><tr><td>2026 年 5 月底</td><td>项目指南安排公布录取结果，申请人登录平台查询</td></tr><tr><td>原则上 2026 年内派出</td><td>本批留学资格保留至 2027 年 12 月 31 日，个人以录取文件为准</td></tr></tbody></table>
+<h3 id="国家系统的操作次序">国家系统的操作次序</h3>
+<ol>
+<li>登录<a href="https://sa.csc.edu.cn/student">国家公派留学管理信息平台</a>，注册账号，按确认过的身份选择国（境）内或国（境）外入口，再选“研究生类”。国内硕士经国内单位推荐攻博，使用国（境）内入口。</li>
+<li>填写基本情况、外语水平、教育与工作经历、主要学术成果。日期对照证书，姓名拼音对照证件。留学身份选错，按 2026 年答疑需重新注册用户名。</li>
+<li>项目开放后，在“申请留学情况”依次核对留学身份、国别或地区、申报项目、受理单位和可利用合作项目。专业跨学科时填拟留学专业及对应二级学科代码。系统查不到外方学校，可按提示在线申请新增。</li>
+<li>填写中文研修计划，按栏目上传 PDF。逐份打开上传后的文件，确认页序、签名、翻译件、印章和最后一页完整，合并文档后尤其要检查。</li>
+<li>正式提交，下载系统生成的申请表，按校内通知办理推荐意见、签章和纸件递交。国家留学基金委不直接接收个人邮寄的申请材料。</li>
+<li>跟进受理状态，保持电话、邮箱畅通。受理单位尚未接收时，可自行提回，修改后须在截止前重新提交。已经接收的，联系受理单位申请退回，并按对方设置的时限重交。</li>
+</ol>
+<p>2026 年的规则把“项目渠道选错”和“其他材料需要修正”分开处理。4 月 1 日 14 时后，项目渠道已不能退回修改。其他材料如经受理单位退回，按系统显示的重新提交时间办理。申请人没有自动延长到 4 月 15 日的补件期。</p>
+<h2 id="九获批之后还要办什么">九、获批之后还要办什么</h2>
+<p>获批后，先在系统下载录取通知、资助资格证书和英文资助证明，核对学校、导师、专业、留学期限、资助期限及派出期限。把资助证明交给外方，落实录取生效、学费减免和正式注册。合作项目若只取得中方奖学金资格，仍需完成校方录取手续。</p>
+<p><strong>派出前</strong>，按要求签订《国家公派出国留学协议书》，办理奖学金专用银行卡、护照、签证、国际旅行健康证书和行前培训，通过<a href="https://www.cscse.edu.cn/">教育部留学服务中心</a>办理机票预订等手续。需要延期、换学校、换导师或变更国别时，先征得所在单位同意，再按规定在线报批。外方允许延期入学，仍要另行确认公派资格如何处理。</p>
+<p>2026 年高水平项目要求学生在<strong>抵达留学所在国后 10 日内</strong>，按当地中国使领馆的要求办理报到，确认资助起算时间。在外期间按协议和管理要求报告学习进展。联培生应在博士在读期间派出，完成国外学习后回国答辩。</p>
+<p>按 2026 年项目答疑，学成后应按期<strong>回国服务两年</strong>，通常从完成学业后回国入境时起算。回国之日起 <strong>3 个月内</strong>，还须在国家公派留学管理信息平台登记回国信息。登记是一次手续，服务期是持续履行的义务。</p>
+<p>计划毕业后在国外做博士后，应在签约前读清相关条款。按<a href="https://gs.dhu.edu.cn/2026/0121/c24857a371212/page.htm">答疑第 43 问</a>，攻博人员毕业后，或联培人员结束联培、回国取得学位后，经批准可在国外从事不超过两年的博士后研究。须事先按规定办理审批，回国服务及违约责任以本人签署的协议和审批结果为准。</p>
+<h2 id="提交前的最后一次核对">提交前的最后一次核对</h2>
+<p>把外方接收信、经费证明、签字版学习计划和系统申请表同时打开，逐项对读。</p>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" disabled> 本年度、入学批次、留学身份、项目名称、受理单位和外方提名情况已经核实。</li>
+<li class="task-list-item"><input type="checkbox" disabled> 学院收件、校内推荐、外方申请和国家网申四个时间都已记下，跨国截止时间已换算。</li>
+<li class="task-list-item"><input type="checkbox" disabled> 姓名拼音、出生日期、学校、导师、专业和工作语言在各份材料中一致。</li>
+<li class="task-list-item"><input type="checkbox" disabled> 入学条件逐条核过，学费承担方、覆盖年限、生活补助和超期费用有明确安排。</li>
+<li class="task-list-item"><input type="checkbox" disabled> 留学起止年月与总月数吻合，资助月数没有误填或漏填。</li>
+<li class="task-list-item"><input type="checkbox" disabled> 外语证明在有效期内，外方要求的单项成绩或认可证明齐全。</li>
+<li class="task-list-item"><input type="checkbox" disabled> 计划和简历已签字，成绩单从本科起完整，非英语材料已附中文译件并按要求盖章。</li>
+<li class="task-list-item"><input type="checkbox" disabled> 申请表已经正式提交并留存，已确认纸件交给谁、推荐意见由谁报送，并会持续查看系统是否退回申请。</li>
+</ul>
+<h2 id="政策原文与办理入口">政策原文与办理入口</h2>
+<p>每年重新申请时，先更新下面几份文件。年度指南看一般资格，项目指南看申请范围与期限，材料说明查签字盖章，答疑查例外。院系通知则用来确定自己最迟哪天交件。</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>文件或入口</th><th>用途</th></tr></thead><tbody><tr><td><a href="https://www.csc.edu.cn/chuguo">国家留学网出国留学专栏</a> · <a href="https://bg.csc.edu.cn/">项目检索</a></td><td>查新年度项目、合作渠道和受理单位</td></tr><tr><td><a href="https://www.csc.edu.cn/article/4048">2026 年国家留学基金资助出国留学人员选派指南</a> · <a href="https://gjc.hnfnu.edu.cn/info/1042/3284.htm">高校转载</a></td><td>第六、七条列明基本条件和暂不受理情形</td></tr><tr><td><a href="https://www.csc.edu.cn/chuguo/s/4032">2026 年高水平项目专栏</a> · <a href="https://www.csc.edu.cn/article/4034">项目指南</a> · <a href="https://ice.ecust.edu.cn/upload/file/20260105/20260105130759_3714.pdf">高校存档 PDF</a></td><td>选拔对象、外语条件、评审、派出和管理</td></tr><tr><td><a href="https://www.csc.edu.cn/article/4035">国内申请人材料说明</a> · <a href="https://www.csc.edu.cn/article/4036">在国外留学申请人材料说明</a></td><td>按本人申报身份选用清单</td></tr><tr><td><a href="https://www.csc.edu.cn/article/4037">申请人常见问题解答</a> · <a href="https://gs.dhu.edu.cn/2026/0121/c24857a371212/page.htm">高校转载</a></td><td>提名、学费、计划、改报、回国服务等特殊情况</td></tr><tr><td><a href="https://sa.csc.edu.cn/student">国家公派留学管理信息平台</a> · <a href="https://origin-bg.csc.edu.cn/attached/file/20251229/20251229111407_0147.pdf#page=3">申报步骤 PDF</a></td><td>个人填报、材料提交、录取查询和后续管理</td></tr><tr><td><a href="https://www.csc.edu.cn/chuguo/s/4227">澳、新、加 19 校 2027 年合作项目通知</a> · <a href="https://oice.hbu.cn/tzgg/1961.jhtml">延期通知转载</a></td><td>仅适用于通知所列合作项目及批次</td></tr></tbody></table>  </div> <nav class="journal-adjacent" aria-label="相邻文章"><a data-chapter="有趣的数学问题总结（一）" href="/blog/fun-math/" rel="next"><span>下一篇</span><strong>有趣的数学问题总结（一）</strong></a></nav> </div> </div> <footer class="reading-footer"> <a class="text-link" data-return href="/blog/">← 返回随记档案</a> <a class="text-link" href="#main">回到开头 ↑</a> </footer> </article> </main>  <footer class="studio-footer footer-reveal"> <div class="studio-shell next-about"> <a href="/about/" data-chapter="关于">联系我 <span aria-hidden="true">↗</span></a> </div> <div class="studio-shell studio-footer-bottom"><span>© 2026 Davis</span><a href="#main">回到顶部 ↑</a><a href="/">封面 ↗</a></div> </footer> <script type="module" src="/_astro/StudioLayout.astro_astro_type_script_index_0_lang.lyi783M2.js"></script>  <script type="module">const e=document.querySelector("[data-cinema-curtain]"),d=e?.querySelector("[data-cinema-greeting]"),t=document.documentElement;if(e&&d&&t.dataset.cinemaArrival==="true"){const i=matchMedia("(prefers-reduced-motion: reduce)");let n=!1,s,r;const a=()=>{n||(n=!0,r?.cancel(),s?.cancel(),delete t.dataset.lifting,e.hidden=!0,delete t.dataset.cinemaArrival,delete t.dataset.cinemaLabel,delete e.dataset.transition)};document.addEventListener("studio:leave",a,{once:!0});const c=t.dataset.cinemaLabel?[[t.dataset.cinemaLabel,"zh-CN",415]]:[["Привет","ru",320],["Bonjour","fr",195],["Hola","es",195],["Hallo","de",195],["Salve","la",195],["Ciao","it",195],["안녕하세요","ko",235],["你好","zh-CN",235],["こんにちは","ja",415]],l=async()=>{e.hidden=!1,e.dataset.transition="greetings";for(const[o,u,m]of c){if(n)return;d.lang=u,d.textContent=o,await new Promise(f=>window.setTimeout(f,m))}if(!n){e.dataset.transition="lifting",t.dataset.lifting="",s=document.getElementById("main")?.animate([{translate:"0 8svh"},{translate:"0 0"}],{duration:680,easing:"cubic-bezier(.22,1,.36,1)"}),r=e.animate([{transform:"translateY(0)"},{transform:"translateY(-101%)"}],{duration:680,easing:"cubic-bezier(.76,.02,.24,1)",fill:"both"});try{await r.finished}finally{a()}}};addEventListener("pagehide",a),i.addEventListener("change",()=>{i.matches&&a()}),addEventListener("keydown",o=>{o.key==="Escape"&&a()}),!i.matches&&t.dataset.motion!=="off"&&typeof e.animate=="function"?l().catch(a):a()}</script> </body> </html>
